@@ -1,7 +1,7 @@
-# Análisis de Tiendas Alura Store
+# Análisis de las Tiendas del Sr. Juan
 
 ## Descripción del Proyecto
-Este proyecto analiza el desempeño de las cuatro tiendas de la cadena **Alura Store** con el objetivo de determinar cuál tienda debería mantenerse, cuál podría cerrarse y cuáles tienen potencial de mejora o expansión.  
+Este proyecto analiza el desempeño de las cuatro tiendas del Sr. Juan con el objetivo de determinar cuál tienda debería mantenerse, cuál podría cerrarse y cuáles tienen potencial de mejora o expansión.  
 
 Se evaluaron factores clave como ingresos totales, calificaciones de clientes, productos más y menos vendidos, categorías de productos y costos de envío promedio.
 
@@ -38,4 +38,23 @@ Se evaluaron factores clave como ingresos totales, calificaciones de clientes, p
 ---
 
 ## Conclusiones y Recomendaciones
-- **Tienda a mantener / no cerrar:**
+- **Tienda a mantener / no cerrar:** **Tienda 1** (mayor ingreso, buena calificación y productos con alta rotación).  
+- **Tienda a cerrar:** **Tienda 4** (menores ingresos, calificación baja y menor desempeño general).  
+- **Tiendas intermedias:** Tiendas 2 y 3 pueden mantenerse, pero no son prioridad para expansión inmediata.  
+
+**Recomendación final:** Concentrar esfuerzos en potenciar la Tienda 1 y cerrar la Tienda 4. Tiendas 2 y 3 se mantienen como apoyo estratégico.
+
+---
+
+## Tecnologías utilizadas
+- Python 3.x  
+- Pandas (análisis de datos)  
+- Matplotlib (visualización de datos)  
+- Jupyter / Google Colab (entorno de desarrollo)
+
+---
+
+## Uso
+1. Clonar el repositorio:  
+```bash
+git clone [URL_DEL_REPOSITORIO]
